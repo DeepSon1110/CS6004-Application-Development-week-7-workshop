@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\Images\iic.png
+wwwroot\Images\student.jpeg
+wwwroot\index.html
+D:\3rd year\Application Development\Workshop\Week7\Week7\wwwroot\css\app.css
+D:\3rd year\Application Development\Workshop\Week7\Week7\wwwroot\css\bootstrap\bootstrap.min.css
+D:\3rd year\Application Development\Workshop\Week7\Week7\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\3rd year\Application Development\Workshop\Week7\Week7\wwwroot\index.html
